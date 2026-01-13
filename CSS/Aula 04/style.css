@@ -1,0 +1,47 @@
+* {
+margin: 10px;
+padding: 5px;
+}
+
+body {
+background-color: rgb(9, 89, 163);
+}
+
+#titulo {
+text-align: center;
+text-shadow: 1px 2px 2px gold;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin: 20px;
+padding: 10px;
+}
+
+h1{
+border: 3px solid;
+border-radius: 25px;
+box-shadow: 5px 5px 10px;
+background-color: rgb(100, 100, 255);
+}
+
+article > p {
+color: whitesmoke;
+}
+
+.lista {
+color: rgb(241, 209, 25)
+}
+
+img {
+width: 365px;
+height: 365px;
+background-color:  rgb(255, 255, 255)
+
+}
+
+figure {
+text-align: center;
+margin: 0 auto;
+background-color: aliceblue;
+width: 30vw;
+box-shadow: 5px 5px 10px
+
+}

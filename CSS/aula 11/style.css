@@ -1,0 +1,28 @@
+.container {
+    background-color: #3f59ea;
+    height: 400px;
+    width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-flow: nowrap
+}
+
+.box {
+    height: 100px;
+    width: 100px;
+    border: 1px double #f8a808;
+    margin: 5px;
+}
+
+.item1 {
+background-color: crimson;
+}
+
+.item2 {
+background-color: gold;
+}
+
+.item3 {
+background-color: green;
+}

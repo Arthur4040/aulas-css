@@ -1,0 +1,32 @@
+body {
+background-color: rgb(226, 226, 235);
+}
+h1 {
+text-align: center;
+}
+
+div {
+margin: 10px;
+width: 200px;
+height: 200px;
+border: 2px solid black;
+}
+
+.box1 {
+    float: left;
+    color: aliceblue;
+    background-color: midnightblue;
+}
+
+.box2 {
+    float: right;
+background-color: orange;
+}
+
+/*float: left; faz com que o elemento flutue para a esquerda,
+    enquanto float: right; faz com que o elemento flutue para a direita.
+    Isso significa que o elemento com float: left; será posicionado à esquerda do seu contêiner pai,
+    enquanto o elemento com float: right; será posicionado à direita do seu contêiner pai. */
+
+    /* nome-aluno - kebapb-case
+    nomeProfesssor - camelCase */

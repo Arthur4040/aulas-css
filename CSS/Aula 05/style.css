@@ -1,0 +1,42 @@
+body {
+background-image: url(./Dante.png);
+background-repeat: no-repeat;
+background-attachment: scroll;
+background-size: cover;
+}
+
+h1 {
+background-color: rgba(0, 0, 0, 0.233);
+color: rgb(255, 17, 0);
+}
+
+.dante {
+    background-color: rgba(0, 0, 0, 0.233);
+}
+
+h2 {
+color: rgb(200, 255, 0);
+}
+
+ul {
+background-color: rgba(0, 0, 0, 0.315);
+color:  rgb(255, 17, 0);
+}
+
+li {
+color:  rgb(255, 17, 0);
+}
+
+header {
+height: 100vh;
+}
+
+main {
+height: 100vh;
+}
+
+p {
+text-indent: 50px;
+background-color: rgba(0, 0, 0, 0.233);
+color:  rgb(255, 17, 0);
+}

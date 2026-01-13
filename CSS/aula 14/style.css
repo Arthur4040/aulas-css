@@ -1,0 +1,44 @@
+body {
+    background-color: darkslateblue;
+    color: ghostwhite;
+}
+
+@media screen and (max-width: 800px) {
+     h1 {
+          color: gold; 
+          font-size: 20px;
+          text-align: center;
+     }
+}
+
+@media print and (max-width: 900px) {
+    h2 {
+        color: crimson; 
+        font-size: 30px;
+        text-align: left;
+    }    
+
+}
+
+@media speech and (max-width:900px) {
+    h3 {
+         color: green; 
+         font-size: 15px;
+         text-align: center;
+    }
+}
+
+@media (min-width: 400px) {
+    h4 {
+         color: rgb(218, 19, 218);
+         font-size: 30px;
+         text-align: right;
+}
+
+@media (min-width: 400px) and (max-width: 800px) {
+    h5 {
+        color: orange;
+        font-size: 30px;
+        text-align: center;
+    }
+}

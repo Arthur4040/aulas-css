@@ -1,0 +1,10 @@
+.container{
+    height: 200px;
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+grid-template-rows: repeat(3, 1fr);
+align-items:end ;
+}
+.valor1{
+background-color: blue;
+}

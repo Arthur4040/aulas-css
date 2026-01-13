@@ -1,0 +1,60 @@
+body {
+background-color: rgb(255, 255, 255);
+}
+
+input:focus {
+     background-color: darkgreen;
+     color: darkorange;
+     font-size: 20px;
+     font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+textarea:focus {
+background-color: indigo;
+color: gold;
+font-family: Georgia, 'Times New Roman', Times, serif;
+font-size: 20px;
+}
+
+a:active {
+    color: #fcf825;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+a:visited {
+color: rgb(204, 35, 35);
+font-size: 16px;
+}
+
+h1:hover {
+text-shadow: 2px 2px 4px indigo;
+}
+
+div {
+text-align: center;
+}
+
+img:hover {
+filter: drop-shadow(10px 10px 10px rgb(82, 8, 255));
+}
+
+img {
+transition: 1.5s ease;
+}
+
+nav > a {
+text-align: center; 
+text-decoration: none;
+margin: 20px;
+padding: 15px;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav > a:hover {
+background-color: rgb(0, 0, 0);
+}
+
+nav {
+text-align: center;
+}

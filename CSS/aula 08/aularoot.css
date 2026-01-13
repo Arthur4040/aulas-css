@@ -1,0 +1,20 @@
+:root {
+    --cor-primaria: rgb(86, 86, 235);
+    --cor-secundaria: rgb(26, 207, 26);
+    --cor-terciaria: #eca41d;
+    --gradiente-pag: linear-gradient(to right, var(--cor-primaria), var(--cor-secundaria)
+    );
+}
+
+    body {
+        background: var(--gradiente-pag);
+    }
+
+    h1 {
+        text-align: center;
+        color: var(--cor-secundaria);
+    }
+
+    p {
+        color: var(--cor-terciaria);
+    }

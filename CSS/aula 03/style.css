@@ -1,0 +1,32 @@
+body {
+    background-color: bisque;
+}
+
+h1 {
+font-size: 60px;
+text-shadow: 5px 5px 5px rgb(193, 224, 16);
+text-align: center;
+}
+
+h2 {
+font-size: 30px;
+text-align: center;
+}
+
+p {
+margin: 15px;
+}
+
+.salgados {
+color: rgb(211, 137, 0);
+}
+
+.doces {
+    color: purple;
+}
+
+.textaobrabo {
+color: rgb(21, 97, 21);
+font-family: "PT Serif", serif;
+font-size: 20px;
+}

@@ -1,0 +1,36 @@
+.container {
+    display: grid;
+    height: 100vh;
+    /* display: inline-grid; */
+    /* grid-template-columns: 100px 200px 300px 400px; */
+    /* grid-template-rows: ; */
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
+
+    grid-template-areas:
+    "header header header header"
+    "main main main aside"
+    "main main main aside"
+    "main main main aside"
+    "footer footer footer footer";
+}
+
+.header {
+    grid-area: header;
+    background-color: gold;
+}
+
+.main {
+    grid-area: main;
+    background-color: purple
+}
+
+.aside {
+    grid-area: aside;
+    background-color: red
+}
+
+.footer {
+    grid-area: footer;
+    background-color: green;
+}

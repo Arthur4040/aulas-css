@@ -1,0 +1,36 @@
+body {
+    background-color: gray;
+    font-style: arial;
+}
+
+@media screen and (max-width:800px) {
+    h1 {
+        color: gold;
+    }
+}
+
+@media screen and (min-width: 481px) and (max-width: 768px) {
+    p {
+        color: ghostwhite;
+        font-size: 1.5em;
+        text-align: center;
+    }
+
+}
+
+@media screen and (max-width:480px) {
+        img {
+            display: none;
+        }
+}
+
+@media screen and (min-width:1025px) {
+    p {
+        text-align: justify;
+    }
+
+    h1, h2 {
+        text-align: center;
+        color: crimson;
+    }
+}
